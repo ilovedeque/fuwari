@@ -132,42 +132,7 @@ ON \cdot OD &= OB^2 \\
 \end{aligned}
 $$
 
-$\implies \Delta OPN \sim \Delta ODP \ \text{(c.g.c)} \implies \widehat{OPN} = \widehat{ODP}$.
-
-Gọi $K$ là tâm đường tròn đi qua ba điểm $D, P, N$.
-
-Bài toán quy về chứng minh $OP \perp KP$ tại $P$.
-
-Gọi $H$ là trung điểm của $DN$.
-
-Vì $\Delta KDN$ cân tại $K \implies KH$ đồng thời là đường cao và phân giác
-$\implies
-\begin{cases}
-KH \perp DN \ \text{tại} \ H \\
-\widehat{DKH} = \frac{\widehat{DKN}}{2}
-\end{cases}$
-
-Mặt khác, xét $\Delta KDP$ cân tại $K$ và $\Delta KPN$ cân tại $K$, ta có:
-$$
-\begin{cases}
-\widehat{KDP} = \frac{180^\circ - \widehat{DKP}}{2} \\
-\widehat{KPN} = \frac{180^\circ - \widehat{PKN}}{2}
-\end{cases}
-$$
-$\implies \widehat{KDP} + \widehat{KPN} = 180^\circ - \frac{\widehat{DKP} + \widehat{PKN}}{2} = 180^\circ - \frac{\widehat{DKN}}{2}$
-
-mà $\frac{\widehat{DKN}}{2} = \widehat{DKH} = 90^\circ - \widehat{KDH}$ nên:
-$$
-\begin{aligned}
-\widehat{KDP} + \widehat{KPN} &= 180^\circ - (90^\circ - \widehat{KDH}) \\
-\widehat{KDP} + \widehat{KPN} &= 90^\circ + \widehat{KDH} \\
-(\widehat{KDP} - \widehat{KDH}) + \widehat{KPN} &= 90^\circ \\
-\widehat{ODP} + \widehat{KPN} &= 90^\circ \\
-\implies \widehat{OPN} + \widehat{KPN} &= 90^\circ \\
-\implies \widehat{OPK} &= 90^\circ \\
-\end{aligned}
-$$
-$\implies OP \perp KP$ tại $P \implies$ đpcm.
+...
 
 ## Đề thi thử HK1 số 3
 
@@ -216,3 +181,9 @@ Từ $AM^2 = AI \cdot AK \implies \frac{AM}{AI} = \frac{AK}{AM}$.
 $\implies \Delta AIM \sim \Delta AMK \ \text{(c.g.c)} \implies \frac{AM}{AK} = \frac{MI}{MK}$.
 
 Đây chính là điều ta cần chứng minh.
+
+c) Chứng minh: $PK \parallel AN$.
+
+_**Chứng minh.**_
+
+...
