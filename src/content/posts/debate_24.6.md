@@ -5,7 +5,7 @@ description: ''
 image: ''
 tags: [debate]
 category: 'Debate'
-draft: true
+draft: false
 lang: 'vi'
 ---
 
