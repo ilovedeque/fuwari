@@ -42,6 +42,6 @@ Note that each subtask has its own independent constraints rather than being str
 - **Subtask 5 [7 points]:** $1 \le Q \le 100$, $1 \le a_i \le 10^5$, and $1 \le b_i \le 10^5$ for each $i$ such that $1 \le i \le Q$.
 - **Subtask 6 [13 points]:** $1 \le Q \le 10^6$, $|a_i| \le 10^9$, and $|b_i| \le 10^9$ for each $i$ such that $1 \le i \le Q$.
 - **Subtask 7 [21 points]:** $1 \le Q \le 10^6$, $|a_i| \le 10^{18}$, and $|b_i| \le 10^{18}$ for each $i$ such that $1 \le i \le Q$.
-- **Subtask 8 [33 points]:** $1 \le Q \le 10$, $1 \le a_i \le 10^{10^6}$, and $1 \le b_i \le 10^{10^6}$, or in other words, the decimal representation of $a_i$ and $b_i$ have no more than $10^6 + 1$ digits for each $i$ such that $1 \le i \le Q$.
+- **Subtask 8 [33 points]:** $1 \le Q \le 10$, $1 \le a_i \le 10^{10^6}$, and $1 \le b_i \le 10^{10^6}$, or in other words, the decimal representations of $a_i$ and $b_i$ have no more than $10^6 + 1$ digits for each $i$ such that $1 \le i \le Q$.
 
 ## Examples (tba)
