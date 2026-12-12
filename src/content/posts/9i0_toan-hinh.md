@@ -3,7 +3,7 @@ title: 9I0 - Các bài toán hình + Lời giải
 published: 2026-12-07
 description: ''
 image: ''
-tags: [Toán]
+tags: [toán]
 category: '9I0'
 draft: false
 lang: 'vi'

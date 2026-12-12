@@ -3,7 +3,7 @@ title: Thuật toán nâng cao (thầy Hoàng) - 12.12
 published: 2026-12-07
 description: ''
 image: ''
-tags: [Tin]
+tags: [tin]
 category: 'Học'
 draft: false 
 lang: 'vi'

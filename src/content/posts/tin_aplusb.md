@@ -3,7 +3,7 @@ title: A Plus B
 published: 2026-12-11
 description: ''
 image: ''
-tags: [Tin]
+tags: [tin]
 category: 'Miscellaneous'
 draft: false
 lang: ''
