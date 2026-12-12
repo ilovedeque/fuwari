@@ -17,6 +17,9 @@ lang: 'vi'
 
 ### Bài 1
 
+<details>
+<summary>Code AC (100%)</summary>
+
 ```cpp
 /**
 *    author:  ilovedeque
@@ -106,10 +109,14 @@ int main() {
 }
 
 ```
+</details>
 
 ### Bài 2
 
 ![Thuật toán Bài 2](/hoanglm_12.12/bai2.png)
+
+<details>
+<summary>Code AC (100%)</summary>
 
 ```cpp
 /**
@@ -203,12 +210,99 @@ int main() {
 }
 
 ```
+</details>
 
 ### Bài 3
 
+![Thuật toán Bài 3 - Trang 1](/hoanglm_12.12/bai3.1.png)
 
+![Thuật toán Bài 3 - Trang 2](/hoanglm_12.12/bai3.2.png)
+
+![Thuật toán Bài 3 - Trang 3](/hoanglm_12.12/bai3.3.png)
+
+![Thuật toán Bài 3 - Trang 4](/hoanglm_12.12/bai3.4.png)
+
+<details>
+<summary>Code trâu (30%)</summary>
+
+```cpp
+/**
+*    author:  ilovedeque
+ *    created: 12.12.2026 16:34:46
+**/
+
+#include <bits/stdc++.h>
+//#pragma GCC optimize("O3, unroll-loops")
+//#pragma GCC target("avx2")
+#define ll long long
+#define int128 __int128
+#define ld long double
+#define st string
+
+using namespace std;
+
+void io(const st& t) {
+#ifdef LOCAL
+    if (fopen("examples/sol.inp", "r")) {
+        freopen("examples/sol.inp", "r", stdin);
+        freopen("examples/sol.out", "w", stdout);
+        freopen("examples/runtime.out", "w", stderr);
+    }
+#endif
+    if (!t.empty()) {
+        st it = t + ".inp", ot = t + ".out";
+        if (fopen(it.c_str(), "r")) {
+            freopen(it.c_str(), "r", stdin);
+            freopen(ot.c_str(), "w", stdout);
+        }
+    }
+}
+
+void solve() {
+    int n, q;
+    ll D, g, r;
+    cin >> n >> D >> g >> r >> q;
+    vector <ll> x(n + 1, 0);
+    for (int i = 1; i <= n; i++) {
+        cin >> x[i];
+    }
+    while (q--) {
+        ll s;
+        cin >> s;
+        for (int i = 1; i <= n; i++) {
+            ll t = x[i] - x[i - 1];
+            if ((s + t) % (g + r) >= g) {
+                t += (g + r) - ((s + t) % (g + r));
+            }
+            s += t;
+        }
+        s += D - x[n];
+        cout << s << " ";
+    }
+}
+
+int main() {
+    using namespace chrono;
+    auto start = high_resolution_clock::now();
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+    cout.tie(nullptr);
+    io("");
+    solve();
+    auto stop = high_resolution_clock::now();
+    auto duration = duration_cast<microseconds>(stop - start);
+    double t = duration.count() * 1.0 / 1000000;
+    cerr << "Runtime: " << t << "s" << endl;
+    return 0;
+}
+
+```
+</details>
 
 ### Bài 4
+
+<details>
+<summary>Code AC (100%)</summary>
 
 ```cpp
 /**
@@ -312,3 +406,4 @@ int main() {
 }
 
 ```
+</details>
