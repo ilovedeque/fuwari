@@ -36,7 +36,7 @@ Note that each subtask has its own independent constraints rather than being str
 
 - **Subtask 0 [0 points]:** Examples.
 - **Subtask 1 [3 points]:** $1 \le Q \le 10^6$, $|a_i| \le 10^{67}$, $|b_i| \le 10^{67}$, and $a_i = -b_i$ for each $i$ such that $1 \le i \le Q$.
-- **Subtask 2 [5 points]:** $1 \le Q \le 324$, $1 \le a_i \le 18$, $1 \le b_i \le 18$, and $2 \le a_i + b_i \le 18$ for each $i$ such that $1 \le i \le Q$.
+- **Subtask 2 [5 points]:** $1 \le Q \le 153$, $1 \le a_i \le 18$, $1 \le b_i \le 18$, and $2 \le a_i + b_i \le 18$ for each $i$ such that $1 \le i \le Q$.
 - **Subtask 3 [8 points]:** $1 \le Q \le 100$, $1 \le a_i \le 500$, and $1 \le b_i \le 500$ for each $i$ such that $1 \le i \le Q$.
 - **Subtask 4 [10 points]:** $1 \le Q \le 10^6$, $1 \le a_i \le 5000$, and $1 \le b_i \le 5000$ for each $i$ such that $1 \le i \le Q$.
 - **Subtask 5 [7 points]:** $1 \le Q \le 100$, $1 \le a_i \le 10^5$, and $1 \le b_i \le 10^5$ for each $i$ such that $1 \le i \le Q$.
